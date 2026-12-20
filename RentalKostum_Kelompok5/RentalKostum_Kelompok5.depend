@@ -1,0 +1,30 @@
+# depslib dependency file v1.0
+1797698081 source:c:\users\amand\downloads\rentalkostum_kelompok5\kostum.cpp
+	"relasi.h"
+
+1797698081 c:\users\amand\downloads\rentalkostum_kelompok5\relasi.h
+	"penyewa.h"
+	"kostum.h"
+
+1797698081 c:\users\amand\downloads\rentalkostum_kelompok5\penyewa.h
+	<iostream>
+	<string>
+
+1797698081 c:\users\amand\downloads\rentalkostum_kelompok5\kostum.h
+	<iostream>
+	<string>
+
+1797698081 source:c:\users\amand\downloads\rentalkostum_kelompok5\main.cpp
+	"mll.h"
+
+1797698081 c:\users\amand\downloads\rentalkostum_kelompok5\mll.h
+	"penyewa.h"
+	"kostum.h"
+	"relasi.h"
+
+1797698081 source:c:\users\amand\downloads\rentalkostum_kelompok5\penyewa.cpp
+	"relasi.h"
+
+1797698081 source:c:\users\amand\downloads\rentalkostum_kelompok5\relasi.cpp
+	"relasi.h"
+
